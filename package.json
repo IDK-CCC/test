@@ -1,0 +1,16 @@
+{
+  "name": "yingtaoyun-order-export",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Export Yingtaoyun order data to local Excel before API access is available.",
+  "type": "module",
+  "scripts": {
+    "export:orders": "node src/export-orders.js",
+    "merge:csv": "node src/merge-csv.js"
+  },
+  "dependencies": {
+    "csv-parse": "^6.1.0",
+    "playwright": "^1.56.1",
+    "xlsx": "^0.18.5"
+  }
+}
